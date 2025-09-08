@@ -1,5 +1,3 @@
-# AWS EC2 (Elastic Compute Cloud)
-
 **EC2 Architecture**
 
 **![Screen_Shot_2020-10-20_at_10-49-43_AM.png](image/Screen_Shot_2020-10-20_at_10-49-43_AM.png)**
